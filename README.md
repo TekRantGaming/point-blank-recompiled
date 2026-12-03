@@ -7,6 +7,7 @@
 [![Latest release](https://img.shields.io/github/v/release/TekRantGaming/point-blank-recompiled?style=for-the-badge&label=release&color=ff4f9a&labelColor=101433)](https://github.com/TekRantGaming/point-blank-recompiled/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/TekRantGaming/point-blank-recompiled/total?style=for-the-badge&color=2f7bff&labelColor=101433)](https://github.com/TekRantGaming/point-blank-recompiled/releases)
 ![Platforms](https://img.shields.io/badge/platforms-Windows-00acc1?style=for-the-badge&labelColor=101433)
+[![Licence](https://img.shields.io/badge/licence-GPL%203.0-6b3a4a?style=for-the-badge&labelColor=101433)](LICENSE)
 
 ### Namco's Point Blank on PC, running natively. Shoot with your mouse or an Xbox controller, no light gun needed.
 
@@ -221,6 +222,15 @@ Game settings live in [`game.toml`](game.toml); `[controller] guncon_ports = [1,
 - PSXRecomp had no light-gun support, so this port adds a **Namco GunCon (NPC-103)** to its controller emulation. The gun answers the game with its ID and the screen position where it "saw" the TV's electron beam. The port works that position out from your cursor or sight and the game's own video timing, the same way the [DuckStation](https://github.com/stenzek/duckstation) emulator does.
 - Port 2's gun only plugs itself in while a second controller is connected, so the game never waits on a calibration screen for a player who isn't there.
 - The framework changes are on the [`pointblank` branch of TekRantGaming/psxrecomp](https://github.com/TekRantGaming/psxrecomp/tree/pointblank).
+
+## License
+
+The port's own source code is licensed under the [**GNU General Public License version 3**](LICENSE) (GPL 3.0 only).
+
+- **Additional permission** (section 7 of the GPL): you may combine this code with the game's recompiled code and psxrecomp, and share the result, even though they are under other licences. The GPL still applies to the port's own code.
+- [psxrecomp](https://github.com/mstan/psxrecomp) (in `psxrecomp`) is under the [PolyForm Noncommercial License 1.0.0](https://github.com/mstan/psxrecomp/blob/master/LICENSE). So are the files this repository started from, which come from psxrecomp's game template (commit `6de9d62`: `CMakeLists.txt`, `codegen_setup.c`, `codegen_setup.h`, `psx_symbols.h`, `scripts/package_release.sh`, `tools/sync_symbols.py`, the psxrecomp icons in `assets` and the project files beside them), with the changes made to them since. Every build of the game includes psxrecomp, so the port as a whole is for non-commercial use only.
+- The game's data and the recompiled code made from the game's executable are not part of this repository and are not covered by this licence.
+- Third party code keeps its own licence: [recomp-ui](https://github.com/TekRantGaming/recomp-ui) (in `recomp-ui`), and the notices of everything the release is built from come with the download, in the `licenses` folder.
 
 ## Credits
 
